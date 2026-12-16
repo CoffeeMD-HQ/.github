@@ -1,0 +1,23 @@
+name: Task or feature
+description: Work with a clear finish line
+projects: ["CoffeeMD-HQ/2"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is missing or wrong, and who does it affect?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What can someone check to say this is finished?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The document, meeting, or issue this came from.
