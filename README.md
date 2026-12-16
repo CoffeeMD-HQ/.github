@@ -1,8 +1,9 @@
 # Organization defaults
 
-This public repository provides default issue forms and a pull request template
-for organization repositories, including private ones. A repository's own
-templates take precedence; issue templates are overridden as a group.
+This public repository provides default issue forms, a pull request template,
+contribution guidelines, and a security policy for organization repositories,
+including private ones. A repository's own corresponding files take
+precedence; issue templates are overridden as a group.
 
 The issue forms request addition to project `CoffeeMD-HQ/2`. The person creating
 an issue needs write access to the project, and the project's workflows control
